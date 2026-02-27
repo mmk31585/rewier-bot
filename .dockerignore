@@ -1,0 +1,9 @@
+.git
+.gitignore
+.env
+data/
+tmp/
+tmp-data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
